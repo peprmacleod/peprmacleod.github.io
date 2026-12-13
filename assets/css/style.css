@@ -199,6 +199,14 @@ p { margin: 0 0 1em; }
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em;
   background: var(--bg-soft); padding: .1rem .35rem; border-radius: 5px;
 }
+.post-figure { margin: 0 0 2rem; }
+.post-figure img {
+  width: 100%; height: auto; border-radius: 10px; display: block;
+  box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+.post-figure figcaption {
+  margin-top: .6rem; font-size: .88rem; color: var(--ink-soft);
+}
 
 /* --- Software cards ---------------------------------------------------- */
 .sw-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; margin: 1.5rem 0; }
