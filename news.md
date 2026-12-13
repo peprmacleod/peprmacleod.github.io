@@ -10,8 +10,9 @@ lead: Announcements, talks, events and milestones from the MacLeOD project.
 {% for post in site.posts %}
   <li>
     <span class="muted small">{{ post.date | date: "%B %-d, %Y" }}{% if post.event %} · {{ post.event }}{% endif %}</span>
-    <p><strong><a href="{% if post.link %}{{ post.link }}{% else %}{{ post.url | relative_url }}{% endif %}">{{ post.title }}</a></strong></p>
+    <p><strong><a href="{{ post.url | relative_url }}">{{ post.title }}</a></strong></p>
     {% if post.summary %}<p class="muted">{{ post.summary }}</p>{% endif %}
+    <p class="small"><a href="{{ post.url | relative_url }}">Read more →</a>{% if post.link %} · <a href="{{ post.link }}">Event page →</a>{% endif %}</p>
   </li>
 {% endfor %}
 </ul>
