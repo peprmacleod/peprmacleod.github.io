@@ -17,7 +17,7 @@ leads:
     role: "Coordinator"
     affiliation: "Institut Agro Rennes / IRISA"
     link: "https://people.irisa.fr/Laetitia.Chapel/"
-    photo: "laetitia.jpg"
+    photo: "laetitia.png"
 
 # Members grouped by partner institution (as on the consortium slide).
 groups:
@@ -47,7 +47,7 @@ groups:
     members:
       - name: "Laetitia Chapel"
         link: "https://people.irisa.fr/Laetitia.Chapel/"
-        photo: "laetitia.jpg"
+        photo: "laetitia.png"
       - name: "Nicolas Courty"
         link: "https://people.irisa.fr/Nicolas.Courty/"
         photo: "nicolas.jpg"
